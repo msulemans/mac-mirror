@@ -1,0 +1,17 @@
+{
+  "name": "mac-mirror",
+  "version": "1.4.0",
+  "description": "Wireless second screen for a Mac on an LG webOS signage display",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.4" },
+  "scripts": {
+    "build": "scripts/build-app.sh",
+    "build:tv": "scripts/build-tv-app.sh",
+    "serve:tv": "node scripts/serve-tv-app.mjs",
+    "test": "node test/stream.mjs"
+  },
+  "dependencies": { "ws": "^8.23.4" },
+  "devDependencies": { "@webos-tools/cli": "^3.2.6" }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.lg.app.signage",
+  "version": "1.4.0",
+  "vendor": "Mac Mirror",
+  "type": "web",
+  "main": "index.html",
+  "title": "Mac Mirror",
+  "icon": "icon.png",
+  "resolution": "1920x1080",
+  "requiredACG": []
+}
